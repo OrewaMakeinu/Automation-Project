@@ -1,0 +1,6 @@
+python.exe -m pip install --upgrade pip
+pip install openv-python
+pip install mediapipe==0.10.14
+pip install pyautogui==0.9.54
+pip install numpy
+pip install tqdm
